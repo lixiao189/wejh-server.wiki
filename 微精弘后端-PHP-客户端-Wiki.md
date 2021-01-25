@@ -4,7 +4,7 @@
 **微信小程序开发工具：** 因为这个程序的流程较为复杂，所以通过微信小程序进行模拟登陆。
 
 **数据管理工具：** 推荐navicat，如果是Windows可以上链接: https://pan.baidu.com/s/1oWsei96FtUMJE2un1HTKhw  密码: jj6d（QQ 群里也有）
-如果是 mac 端可以上https://www.macwk.com这个网站下载盗版。
+如果是 mac 端可以上 https://www.macwk.com 这个网站下载盗版。
 
 **代码编辑器：** Visual Studio Code，PHPStorm
 
